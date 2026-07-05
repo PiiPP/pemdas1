@@ -1,0 +1,304 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+/* ================= ABOUT US PAGE STYLING (THEME SAGE GREEN) ================= */
+:root {
+    --text-main: #3C3341;
+    --text-sub: #7A727E;
+    --hijau-tua: #1E3F20;
+    --hijau-sage: #8DAA91;
+}
+
+/* --- 1. HERO SECTION --- */
+/* =========================================================================
+   STYLE ABOUT US SECTION (PREMIUM & MINIMALIS)
+   ========================================================================= */
+
+.about-premium-section {
+    background-color: #ffffff;
+    padding: 80px 6%;          /* Jarak atas-bawah longgar, kanan-kiri fit seimbang */
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-premium-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; /* Membagi ruang teks lebih besar dari gambar */
+    gap: 60px;                          /* Jarak pemisah tengah yang pas */
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+}
+
+/* --- KONTEN SISI TEKS --- */
+.about-tagline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--hijau-sage);
+    display: block;
+    margin-bottom: 10px;
+}
+
+.about-main-title {
+    font-family: 'Playfair Display', serif;
+    color: var(--hijau-tua);
+    font-size: 42px; /* Diperbesar agar terkesan megah dan berbobot */
+    margin: 0 0 25px 0;
+    font-weight: 600;
+}
+
+.about-sub-quote {
+    font-family: 'Playfair Display', serif;
+    color: var(--hijau-tua);
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0 0 20px 0;
+    line-height: 1.4;
+}
+
+.about-description {
+    font-family: 'Montserrat', sans-serif;
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 45px 0;
+}
+
+/* --- GRID FEATURE ICONS --- */
+.about-features-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.about-feature-item {
+    display: flex;
+    align-items: center; /* Ikon dan Teks sejajar menyamping secara horizontal */
+    gap: 15px;
+    flex: 1;
+}
+
+/* Kotak Lingkaran Bulat untuk Ikon */
+.about-feature-icon {
+    background-color: #f3f7f4; /* Hijau sage ultra tipis */
+    color: var(--hijau-tua);   /* Warna ikon senada warna dasar web */
+    font-size: 18px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0; /* Mencegah lingkaran berubah lonjong */
+}
+
+.about-feature-text h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #333333;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 3px 0;
+}
+
+.about-feature-text p {
+    font-family: 'Montserrat', sans-serif;
+    color: #888888;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* --- KONTEN SISI GAMBAR KUBAH (ARCH) --- */
+.about-image-side {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.arch-image-wrapper {
+    width: 100%;
+    max-width: 420px; /* Batas lebar gambar */
+    height: 520px;    /* Batas tinggi proporsional */
+    background-color: #8fa48b; /* Warna latar belakang sage sesuai screenshot kamu */
+    
+    /* Membuat bentuk setengah kubah melengkung di atas (Arch Style) */
+    border-top-left-radius: 250px;
+    border-top-right-radius: 250px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05); /* Shadow tipis mewah di bawah kubah */
+}
+
+.arch-image-wrapper img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain; /* Agar sketsa bunga tidak terpotong */
+}
+
+/* =========================================================================
+   RESPONSIVE HANDLING
+   ========================================================================= */
+@media (max-width: 992px) {
+    .about-premium-container {
+        grid-template-columns: 1fr; /* Di tablet/HP posisi gambar pindah ke bawah teks */
+        gap: 40px;
+    }
+    .about-image-side {
+        justify-content: center;
+    }
+    .about-main-title { font-size: 34px; }
+}
+
+@media (max-width: 576px) {
+    .about-features-grid {
+        flex-direction: column; /* Di HP ikon berjejer vertikal ke bawah agar tidak padat */
+        gap: 20px;
+    }
+    .arch-image-wrapper {
+        height: 400px;
+    }
+}
+
+/* =========================================================================
+   STYLE OUR STORY SECTION (PREMIUM GRID - FULL WIDTH FIT)
+   ========================================================================= */
+
+.story-premium-section {
+    background-color: #ffffff; /* Latar belakang bersih mengikuti alur web */
+    padding: 60px 4%;         /* Padding 4% kanan-kiri agar seragam melar penuh */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.story-premium-container {
+    background-color: #f6f8f6;  /* Menggunakan warna abu-hijau soft tipis seperti di gambar */
+    border-radius: 24px;        /* Kelengkungan sudut premium */
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Membagi 2 kolom seimbang (Kiri gambar, Kanan teks) */
+    overflow: hidden;           /* Memotong ujung gambar agar mengikuti kelengkungan border-radius */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* --- SEKTOR SISI GAMBAR --- */
+/* Cari bagian ini di CSS kamu dan sesuaikan agar tinggi gambar mengikuti panjang teks secara fleksibel */
+.story-image-side {
+    position: relative;
+    width: 100%;
+    min-height: 480px; /* Diubah dari height menjadi min-height agar seimbang dengan teks karangan yang baru */
+    height: 100%;
+}
+
+.story-image-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Badge Oval Bloom Heaven di Atas Gambar */
+.story-badge-overlay {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    background-color: #ffffff;
+    color: var(--hijau-tua);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 50px;       /* Membuat bentuk oval sempurna seperti screenshot */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- SEKTOR SISI TEKS CERITA --- */
+.story-text-side {
+    padding: 50px 60px;        /* Memberikan ruang napas longgar agar teks tidak mepet ke tepi */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    /* Memposisikan teks pas di tengah secara vertikal */
+}
+
+.story-title {
+    font-family: 'Playfair Display', serif;
+    color: var(--hijau-tua);
+    font-size: 36px;
+    margin: 0 0 15px 0;
+    font-weight: 600;
+}
+
+/* Garis dekoratif kecil di bawah judul */
+.story-line-accent {
+    width: 50px;
+    height: 3px;
+    background-color: var(--hijau-sage);
+    margin-bottom: 30px;
+    border-radius: 2px;
+}
+
+.story-paragraph {
+    font-family: 'Montserrat', sans-serif;
+    color: #444444;            /* Warna abu gelap agar kontras keterbacaan meningkat */
+    font-size: 14.5px;
+    line-height: 1.7;          /* Jarak antar baris kalimat lebih renggang & profesional */
+    margin: 0 0 20px 0;
+}
+
+.story-paragraph:last-child {
+    margin-bottom: 0;          /* Menghilangkan margin bawah pada paragraf terakhir */
+}
+
+/* =========================================================================
+   RESPONSIVE HANDLING (Biar tidak hancur di layar Tablet & HP)
+   ========================================================================= */
+@media (max-width: 992px) {
+    .story-premium-container {
+        grid-template-columns: 1fr; /* Menumpuk vertikal (Gambar di atas, teks di bawah) */
+    }
+    .story-text-side {
+        padding: 40px 30px;     /* Mengecilkan padding teks di layar kecil */
+    }
+    .story-image-side {
+        height: 300px;          /* Mengurangi tinggi gambar di tablet */
+    }
+}
+
+@media (max-width: 576px) {
+    .story-title {
+        font-size: 28px;
+    }
+    .story-image-side {
+        height: 220px;          /* Lebih pendek lagi khusus layar HP */
+    }
+    .story-badge-overlay {
+        bottom: 15px;
+        right: 15px;
+        padding: 8px 18px;
+        font-size: 12px;
+    }
+}
+
+:root {
+    --text-main: #3C3341;
+    --text-sub: #7A727E;
+    --hijau-tua: #1E3F20;
+    --hijau-sage: #8DAA91;
+}

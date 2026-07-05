@@ -1,0 +1,236 @@
+.footer-section {
+    background-color: var(--hijau-tua); /* Menggunakan variabel warna hijau tua yang kemarin */
+    color: #ffffff;
+    padding: 60px 10% 20px 10%;
+    font-size: 13px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 150px;
+}
+
+/* Khusus kolom profil & newsletter kita buat sedikit lebih lebar */
+.footer-about {
+    flex: 1.5;
+}
+.footer-news {
+    flex: 1.5;
+}
+
+/* Gaya Logo di Footer */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-logo-img {
+    width: 35px;
+    height: 35px;
+}
+
+.logo-text h2 {
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.logo-text .tagline {
+    margin: 0;
+    font-size: 10px;
+    font-style: italic;
+    opacity: 0.7;
+}
+
+.footer-desc {
+    line-height: 1.6;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+/* Media Sosial */
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-link {
+    text-decoration: none;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.social-link:hover {
+    background: var(--hijau-sage);
+}
+
+/* Pengaturan Judul Kolom & Link */
+.footer-col h3 {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.3s, padding-left 0.3s;
+}
+
+.footer-col ul li a:hover {
+    opacity: 1;
+    padding-left: 5px; /* Efek bergeser sedikit saat di-hover */
+}
+
+/* Kolom Kontak */
+.footer-contact p {
+    margin: 0 0 15px 0;
+    opacity: 0.8;
+}
+
+.main-footer {
+    background-color: #2c2c2c; /* Warna gelap agar kontras dengan body yang krem */
+    color: #fdfaf7;
+    padding: 60px 10% 20px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #d4a373;
+}
+
+.footer-box h4 {
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-box h4::after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background: #d4a373;
+    bottom: 0;
+    left: 0;
+}
+
+.footer-box p {
+    line-height: 1.6;
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+/* Link di Footer */
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+    color: #d4a373;
+    padding-left: 5px;
+}
+
+/* Icon Sosial Media */
+.socials {
+    margin-top: 20px;
+}
+
+.socials a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: white;
+    color: var(--hijau-tua);
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background: var(--hijau-sage);
+    transform: translateY(-5px);
+}
+
+/* Copyright Bagian Bawah */
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.footer-bottom span {
+    font-style: italic;
+    color: #d4a373;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-box h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
